@@ -1,0 +1,7 @@
+# Keep router backups, local configuration and test data out of this repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/podkop-watchdog.sh
+!/podkop-failover.sh
